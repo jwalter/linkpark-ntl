@@ -1,11 +1,11 @@
-@import "@fontsource-variable/overpass/wght.css";
 @import "tailwindcss";
 
 /* Whole-screen layout without scrolling, see main.ts */
 @custom-variant fit (&:where(.fit, .fit *));
 
 @theme {
-  --font-sans: "Overpass Variable", ui-sans-serif, system-ui, sans-serif;
+  /* The device's own font: nothing to download */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Colors taken from Swedish parking guidance signs */
   --color-skylt: #0f4c92;
